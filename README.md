@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/meok-haulage-governance-bridge-mcp -->
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/meok-haulage-governance-bridge-mcp.html)
 
 # meok-haulage-governance-bridge-mcp
 
@@ -76,7 +75,6 @@ And the haulage trade-compliance stack:
 
 MIT © 2026 Nicholas Templeman / MEOK AI Labs · [haulage.app](https://haulage.app)
 
-
 ## Configuration
 
 Add to your `claude_desktop_config.json` (Claude Desktop) or your MCP client config:
@@ -100,7 +98,6 @@ Once configured, ask your assistant, for example:
 - "Use `crosswalk_to_ai_act` to …"
 - "Use `classify_ai_risk_tier` to …"
 - "Use `list_provider_obligations` to …"
-
 
 <!-- GEO-FOOTER:v1 -->
 
